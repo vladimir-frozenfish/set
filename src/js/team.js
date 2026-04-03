@@ -31,22 +31,3 @@ export class Team {
     return [...this.members]
   }
 }
-
-
-// let team = new Team()
-// team.add(new Character(1, 'Ivan', 'маг'))
-// team.add(new Character(2, 'Vladimir', 'лучник'))
-// team.add(new Character(3, 'Vladimir', 'лучник'))
-// team.add(new Character(5, 'Vladimir', 'лучник'))
-
-// console.log(team.members)
-
-// let playersList = [
-//   new Character(6, 'Kolya', 'лучник'),
-//   new Character(8, 'Vasya', 'мечник'),
-//   new Character(10, 'Petya', 'маг'),
-// ]
-
-// team.addAll(playersList)
-// console.log(team.members)
-// console.log(team.toArray())
